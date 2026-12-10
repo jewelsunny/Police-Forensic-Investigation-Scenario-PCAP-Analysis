@@ -128,5 +128,5 @@ He might use it to intercept traffic to gather usernames and passwords (see Fig 
 ## 4. CONCLUSION
 In conclusion, our investigation into child abuse, aided by the analysis of the PCAP file, has yielded crucial evidence essential for prosecuting offenders and safeguarding vulnerable individuals. Through meticulous examination of network traffic and digital communications, we have successfully identified illicit activities, including the distribution and possession of child abuse materials. The evidence obtained from the analysis of the PCAP file serves as a cornerstone in building a robust case against perpetrators, ensuring justice is served, and protecting the welfare of victims. This investigation underscores the importance of leveraging advanced technological tools and expertise in combating online crimes, reaffirming the commitment to upholding the safety and security of our communities.
 
-
+[^1] Reference
 
